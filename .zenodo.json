@@ -1,0 +1,41 @@
+{
+  "upload_type": "software",
+  "license": "MIT",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Batista, Ana Carolina Bontempi",
+      "affiliation": "Graduate Program in Dentistry, Universidade Paulista (UNIP), São Paulo, Brazil"
+    },
+    {
+      "name": "Galiza, Thiago Costa de Oliveira",
+      "affiliation": "Graduate Program in Dentistry, Universidade Paulista (UNIP), São Paulo, Brazil"
+    },
+    {
+      "name": "Ferrarezi, Gabriele Lucas",
+      "affiliation": "Graduate Program in Dentistry, Universidade Paulista (UNIP), São Paulo, Brazil"
+    },
+    {
+      "name": "Malateaux, Gabriela",
+      "affiliation": "Graduate Program in Dentistry, Universidade Paulista (UNIP), São Paulo, Brazil"
+    },
+    {
+      "name": "Mesquita, Alfredo Mikail Melo",
+      "affiliation": "Graduate Program in Dentistry, Universidade Paulista (UNIP), São Paulo, Brazil"
+    },
+    {
+      "name": "Soares, Fernanda Cunha",
+      "affiliation": "Graduate Program in Dentistry, Universidade Paulista (UNIP), São Paulo, Brazil"
+    }
+  ],
+  "keywords": [
+    "SB Brasil",
+    "oral health surveys",
+    "dental caries",
+    "adolescents",
+    "Brazil",
+    "Stata"
+  ],
+  "title": "SB Brasil 2003–2010–2023 harmonized database: Stata harmonization code (adolescents 15–19 years)",
+  "description": "Stata code to harmonize the 2003, 2010 and 2023 SB Brasil national oral health surveys into a single stacked database for adolescents aged 15 to 19 years, including the municipal per capita household income table (Brazilian Demographic Censuses 2000, 2010 and 2022). The original SB Brasil databases are publicly available from the Brazilian Ministry of Health and are not redistributed."
+}
